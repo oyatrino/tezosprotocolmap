@@ -278,5 +278,20 @@
       "nayBallots": 0,
       "passBallots": 19
     }
+  },
+  "Vienna": {
+    "number": 26,
+    "hash": "PtViennaBpBo7SqMhW2PbXBeBDnKS4QyyaBb3pQNkAx86WL8Ezc",
+    "activationDate": null,
+    "mainnet": false,
+    "lat": 48.2084,
+    "lon": 16.3725,
+    "voting": {
+      "epoch": 103,
+      "result": "voting",
+      "yayBallots": 12,
+      "nayBallots": 0,
+      "passBallots": 1
+    }
   }
 }

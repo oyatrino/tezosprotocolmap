@@ -84,4 +84,8 @@
     <name>Ushuaia, Argentina</name>
     <desc>City in Argentina</desc>
   </wpt>
+  <wpt lat="48.2084" lon="16.3725">
+    <name>Vienna, Austria</name>
+    <desc>City in Austria</desc>
+  </wpt>
 </gpx>
